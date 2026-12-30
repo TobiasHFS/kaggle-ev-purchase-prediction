@@ -1,6 +1,8 @@
 # Kaggle EV Purchase Prediction
 
-Feature engineering, boosting models and ensemble experiments for [Kaggle Playground Series S6E9](https://www.kaggle.com/competitions/playground-series-s6e9).
+Experiments with features, boosted trees and ensembles for predicting electric vehicle purchases in [Kaggle Playground Series S6E9](https://www.kaggle.com/competitions/playground-series-s6e9).
+
+I tried this competition in my spare time. Codex and Google Antigravity helped write and revise much of the code.
 
 ## Training
 
@@ -23,7 +25,3 @@ XGBoost and CatBoost currently use CUDA. Change their settings in `src/models.py
 Ensemble weights are fitted on out-of-fold predictions. Scores from that step include the effect of selecting the blend weights.
 
 [MIT license](LICENSE).
-
-## AI assistance
-
-This project was developed with heavy AI assistance. Codex and Google Antigravity are the main coding tools I use across these projects.
